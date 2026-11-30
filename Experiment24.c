@@ -22,7 +22,7 @@ int main() {
 
  fprintf(fp, "%d %s %.2f\n", rollNo, name, marks);
  fclose(fp);
- printf("\nStudent details saved to file    successfully.\n");
+ printf("\nStudent details saved to file successfully.\n");
 
  // Reading from the file
  fp = fopen("student.txt", "r");
